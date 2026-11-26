@@ -1,0 +1,10 @@
+﻿sample_name,Treatment,Time,Replicate
+T48_Host_A,Host,48,A
+T48_Host_B,Host,48,B
+T48_Host_C,Host,48,C
+T48_Infected_A,Infected,48,A
+T48_Infected_B,Infected,48,B
+T48_Infected_C,Infected,48,C
+T48_f2_A,Media,48,A
+T48_f2_B,Media,48,B
+T48_f2_C,Media,48,C

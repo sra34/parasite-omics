@@ -1,0 +1,76 @@
+contig_id,COG_letter,COG_description,Order,DE_direction,log2FoldChange_shrunk,padj_raw,Description,Preferred_name,Short_label
+k127_395855,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,5.1610445,2.37E-18,"Catalyzes the hydrolysis of UDP-3-O-myristoyl-N- acetylglucosamine to form UDP-3-O-myristoylglucosamine and acetate, the committed step in lipid A biosynthesis",lpxC,Lipid A deacetylase
+k127_823509,C,Energy production and conversion,Oceanospirillales,Infection-enriched,4.52309369,1.61E-07,Aldehyde dehydrogenase family,xylC,Aldehyde dehydrogenase
+k127_974219,C,Energy production and conversion,Leptospirales,Infection-enriched,4.3382281,1.07E-13,phosphoenolpyruvate carboxykinase (ATP) activity,PCK1,PEP carboxykinase
+k127_192726,C,Energy production and conversion,Leptospirales,Infection-enriched,4.331925777,2.28E-10,Pyruvate dehydrogenase,pdhB,Pyruvate dehydrogenase
+k127_727001,C,Energy production and conversion,Leptospirales,Infection-enriched,4.293817392,2.16E-14,aldo keto reductase family,tas,Aldo-keto reductase
+k127_287868,C,Energy production and conversion,Leptospirales,Infection-enriched,4.246304499,5.85E-13,"Acyl-CoA dehydrogenase, C-terminal domain",-,Acyl-CoA dehydrogenase
+k127_424070,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,4.244937417,1.52E-12,EAL domain,-,EAL domain protein
+k127_10656,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,4.223186772,8.97E-12,Motif C-terminal to PAS motifs (likely to contribute to PAS structural domain),-,PAS-associated domain
+k127_437843,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,4.213776032,3.29E-15,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase",-,Histidine kinase-like ATPase
+k127_982428,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,4.202994933,1.44E-13,Glycosyltransferase like family 2,-,Glycosyltransferase family 2
+k127_1475603,C,Energy production and conversion,Leptospirales,Infection-enriched,4.17408204,2.54E-17,Belongs to the UDP-glucose GDP-mannose dehydrogenase family,ugd,UDP-glucose/GDP-mannose dehydrogenase
+k127_52432,C,Energy production and conversion,Leptospirales,Infection-enriched,4.15272263,1.21E-12,Nitric oxide reductase large subunit,-,Nitric oxide reductase
+k127_1621873,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,4.106504344,3.38E-09,Adenylate cyclase,-,Adenylate cyclase
+k127_1567216,C,Energy production and conversion,Leptospirales,Infection-enriched,4.106053693,3.14E-15,aconitate hydratase,acnA,Aconitate hydratase
+k127_1139707,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,4.070385716,4.35E-05,membrane protein involved in D-alanine export,-,D-alanine exporter
+k127_1633769,C,Energy production and conversion,Leptospirales,Infection-enriched,4.070258401,1.97E-08,acyl-CoA dehydrogenase,acd,Acyl-CoA dehydrogenase
+k127_55499,C,Energy production and conversion,Leptospirales,Infection-enriched,4.060225288,3.78E-17,radical SAM domain protein,-,Radical SAM protein
+k127_1296230,C,Energy production and conversion,Leptospirales,Infection-enriched,4.045878358,5.85E-15,PFAM Acyl-CoA dehydrogenase,-,Acyl-CoA dehydrogenase
+k127_133577,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,4.043023334,1.75E-07,"Two component, sigma54 specific, transcriptional regulator, Fis family",-,Sigma54 response regulator
+k127_449196,C,Energy production and conversion,Leptospirales,Infection-enriched,4.041008811,6.91E-13,The transhydrogenation between NADH and NADP is coupled to respiration and ATP hydrolysis and functions as a proton pump across the membrane,pntB,NAD(P) transhydrogenase
+k127_356111,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,4.040466115,1.78E-12,"Catalyzes the first step in hexosamine metabolism, converting fructose-6P into glucosamine-6P using glutamine as a nitrogen source",glmS,Glucosamine-6-P synthase
+k127_1108844,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,4.026332352,2.46E-12,PFAM Nucleotidyl transferase,-,Nucleotidyl transferase
+k127_368287,C,Energy production and conversion,Leptospirales,Infection-enriched,4.003510348,3.68E-13,"electron transfer flavoprotein, alpha subunit",etfA,Electron transfer flavoprotein
+k127_467745,C,Energy production and conversion,Candidatus Pelagibacterales,Infection-enriched,3.953665503,1.69E-12,Pyridine nucleotide-disulphide oxidoreductase,MA20_08170,Pyridine nucleotide-disulfide oxidoreductase
+k127_1097267,C,Energy production and conversion,Oceanospirillales,Infection-enriched,3.950124152,4.39E-10,"Catalyzes the oxidation of acetaldehyde, benzaldehyde, propionaldehyde and other aldehydes",-,Aldehyde dehydrogenase
+k127_587019,C,Energy production and conversion,Leptospirales,Infection-enriched,3.928136137,2.29E-12,Alcohol dehydrogenase GroES-like domain,-,Alcohol dehydrogenase
+k127_477549,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.912414436,5.76E-15,Mycolic acid cyclopropane synthetase,-,Mycolic acid cyclopropane synthase
+k127_291486,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.885695428,3.10E-06,Belongs to the ompA family,-,OmpA family protein
+k127_1141424,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.873558283,3.19E-12,Domain of unknown function (DUF4114),-,DUF4114 protein
+k127_153293,M,Cell wall/membrane/envelope biogenesis,Oceanospirillales,Infection-enriched,3.866974851,2.09E-05,mandelate racemase muconate lactonizing,-,Mandelate racemase-like protein
+k127_106565,C,Energy production and conversion,Leptospirales,Infection-enriched,3.866419225,1.87E-08,"lysine 2,3-aminomutase",kamA,"Lysine 2,3-aminomutase"
+k127_1011779,C,Energy production and conversion,Leptospirales,Infection-enriched,3.861757177,3.13E-10,alcohol dehydrogenase,-,Alcohol dehydrogenase
+k127_858990,M,Cell wall/membrane/envelope biogenesis,NA,Infection-enriched,3.859267927,2.29E-10,Fibronectin type 3 domain,-,Fibronectin type III protein
+k127_454249,M,Cell wall/membrane/envelope biogenesis,Rhodobacterales,Infection-enriched,3.844294555,7.46E-05,sulfurtransferase,-,Sulfurtransferase
+k127_1329385,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.835023048,1.69E-08,cheY-homologous receiver domain,-,CheY receiver domain
+k127_1029762,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.831570325,1.53E-08,Membrane bound O-acyl transferase MBOAT family protein,algI,MBOAT acyltransferase
+k127_524885,C,Energy production and conversion,Leptospirales,Infection-enriched,3.823772836,1.47E-04,4Fe-4S binding domain,-,4Fe-4S binding protein
+k127_723873,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.8041823,4.84E-11,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase",-,Histidine kinase-like ATPase
+k127_1443100,M,Cell wall/membrane/envelope biogenesis,NA,Infection-enriched,3.802766101,2.34E-07,Fibronectin type 3 domain,-,Fibronectin type III protein
+k127_658075,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.794656615,1.14E-15,domain protein,-,Domain protein
+k127_508756,C,Energy production and conversion,Leptospirales,Infection-enriched,3.776065101,6.76E-11,Belongs to the citrate synthase family,gltA,Citrate synthase
+k127_1330223,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.775331554,7.36E-14,domain protein,-,Domain protein
+k127_434614,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.762092329,2.69E-04,guanylate cyclase catalytic domain,-,Guanylate cyclase
+k127_1622549,C,Energy production and conversion,Leptospirales,Infection-enriched,3.758699644,2.26E-09,Luciferase-like monooxygenase,limB,Luciferase-like monooxygenase
+k127_808914,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.746216113,1.48E-17,domain protein,-,Domain protein
+k127_1661776,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.73355246,1.58E-04,Catalyzes the addition of meso-diaminopimelic acid to the nucleotide precursor UDP-N-acetylmuramoyl-L-alanyl-D-glutamate (UMAG) in the biosynthesis of bacterial cell-wall peptidoglycan,murE,Peptidoglycan ligase
+k127_432911,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.733138483,3.00E-12,Glycosyltransferase Family 4,-,Glycosyltransferase family 4
+k127_1529179,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.72468564,2.29E-15,Belongs to the BCCT transporter (TC 2.A.15) family,-,BCCT transporter
+k127_1518093,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.718758633,1.91E-09,#NAME?,-,cAMP-dependent regulatory protein
+k127_964410,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.696197104,4.54E-14,amine dehydrogenase activity,-,Amine dehydrogenase
+k127_1103589,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.694127586,1.96E-08,"COG4591 ABC-type transport system, involved in lipoprotein release, permease component",lolC,ABC lipoprotein transporter
+k127_964419,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.692958646,4.44E-15,amine dehydrogenase activity,-,Amine dehydrogenase
+k127_336859,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.692275002,6.26E-09,Tetratricopeptide repeat,-,Tetratricopeptide repeat protein
+k127_270335,M,Cell wall/membrane/envelope biogenesis,Leptospirales,Infection-enriched,3.674261046,8.37E-12,"BCCT, betaine/carnitine/choline family transporter",opuD,BCCT transporter
+k127_1005611,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.674099044,1.10E-06,"3',5'-cyclic-GMP phosphodiesterase activity",-,c-di-GMP phosphodiesterase
+k127_1579801,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.66076259,1.58E-12,cyclic nucleotide-binding,-,Cyclic nucleotide-binding protein
+k127_1508459,C,Energy production and conversion,Leptospirales,Infection-enriched,3.660720418,3.27E-11,"Pyridine nucleotide-disulphide oxidoreductase, dimerisation domain",lpdA,Pyridine nucleotide-disulfide oxidoreductase
+k127_450093,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.656600162,4.11E-07,His Kinase A (phosphoacceptor) domain,-,Histidine kinase phosphoacceptor
+k127_1608824,C,Energy production and conversion,Leptospirales,Infection-enriched,3.655173133,4.28E-06,Component of the sulfite reductase complex that catalyzes the 6-electron reduction of sulfite to sulfide. This is one of several activities required for the biosynthesis of L- cysteine from sulfate,cysI,Sulfite reductase
+k127_1025155,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.648121819,3.78E-17,domain protein,-,Domain protein
+k127_738453,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.647040782,5.75E-11,photoreceptor activity,-,Photoreceptor protein
+k127_1394716,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.644141586,6.79E-06,Belongs to the anti-sigma-factor antagonist family,rsbV,Anti-sigma-factor antagonist
+k127_62628,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.643498762,5.59E-08,Diguanylate cyclase,-,Diguanylate cyclase
+k127_234762,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.641300688,1.08E-07,"histidine kinase, HAMP",-,HAMP histidine kinase
+k127_227393,M,Cell wall/membrane/envelope biogenesis,Cytophagales,Infection-enriched,3.63649123,2.10E-11,C-terminal domain of CHU protein family,-,CHU family protein
+k127_1308627,C,Energy production and conversion,Leptospirales,Infection-enriched,3.633253892,2.80E-07,Acetyl-CoA hydrolase/transferase C-terminal domain,-,Acetyl-CoA hydrolase/transferase
+k127_954488,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.556886818,2.48E-05,Histidine kinase,pdtaS,Histidine kinase
+k127_603082,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.556867686,1.20E-07,"Transcriptional regulatory protein, C terminal",-,Transcriptional regulator
+k127_789057,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.548744438,5.34E-05,AAA ATPase domain,-,AAA ATPase
+k127_999939,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.535148211,6.02E-07,antisigma factor binding,ttg2E,Anti-sigma factor-binding protein
+k127_194997,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.499705116,2.54E-08,"Adenylyl- / guanylyl cyclase, catalytic domain",-,Adenylyl/guanylyl cyclase
+k127_534386,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.490216927,5.35E-12,domain protein,-,Domain protein
+k127_121860,T,Signal transduction mechanisms,Leptospirales,Infection-enriched,3.487979403,9.16E-09,PFAM Formylglycine-generating sulfatase enzyme,-,Formylglycine-generating sulfatase
+k127_1168172,T,Signal transduction mechanisms,Alteromonadales,Host-enriched,-3.672887943,1.39E-06,Histidine kinase,-,Histidine kinase
+k127_505605,C,Energy production and conversion,Alteromonadales,Host-enriched,-3.744115701,5.01E-05,Catalase,katA,Catalase
