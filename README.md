@@ -43,6 +43,9 @@ Protist parasites are widespread in marine microbial communities, but their effe
 * Raw sequence data for this project are available in NCBI SRA under BioProject [PRJNA1492030](https://www.ncbi.nlm.nih.gov/bioproject/1492030)
 * Project metadata and associated datasets are found on [BCO-DMO](https://www.bco-dmo.org/project/953588)
 * Raw LC-MS data is on [MetaboLights](https://www.ebi.ac.uk/metabolights/MTBLS11219)
+* Large data files required to run the metatranscriptomics R code (Salmon quant.sf files, Kaiju taxonomy tables, 
+  and EggNOG annotation files), as well as QIIME 2 artifacts for amplicon analysis and MZmine/SIRIUS files for metabolomics are   archived on [Zenodo](https://doi.org/10.5281/zenodo.24591770)
+
 
 
 
