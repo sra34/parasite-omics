@@ -1,5 +1,5 @@
 ## Code to process 16S rRNA data of bacteria exposed to labile DOM
-# Updated 11/26/2026
+# Updated 11/30/2026
 # Sean R. Anderson
 
 # Load packages
@@ -11,13 +11,14 @@ library(phyloseq)
 library(emmeans)
 
 # Load 16S taxonomy file and curate
-taxonomy <- read_qza(file = "asv_taxa.qza")
+taxonomy <- read_qza(file = "asv_taxa_144.qza")
 tax_tab_16S <- taxonomy$data %>% # Convert to data frame, tab separate and rename taxa levels, and remove row with confidence values
   as.data.frame() %>%
-  separate(Taxon, sep = ";", c("Domain", "Phylum", "Class", "Order", "Family", "Genus")) %>% 
+  separate(Taxon, sep = ";", c("Domain","Kingdom", "Phylum", "Class", "Order", "Family", "Genus")) %>% 
   column_to_rownames("Feature.ID") %>%
   dplyr::select(-Confidence)
 tax_tab_16S$Domain <- gsub("^.{0,3}", "", tax_tab_16S$Domain) # Clean up the taxonomy names for each level
+tax_tab_16S$Kingdom <- gsub("^.{0,4}", "", tax_tab_16S$Kingdom)
 tax_tab_16S$Phylum <- gsub("^.{0,4}", "", tax_tab_16S$Phylum)
 tax_tab_16S$Class <- gsub("^.{0,4}", "", tax_tab_16S$Class)
 tax_tab_16S$Order <- gsub("^.{0,4}", "", tax_tab_16S$Order)
@@ -37,7 +38,7 @@ ps <- phyloseq(tax_table(as.matrix(tax_tab_16S)), otu_table(count_tab, taxa_are_
 taxa_names(ps) <- paste0("ASV", seq(ntaxa(ps))) # Rename ASVs to be sequential
 ps_new = subset_taxa(ps, Order != "Chloroplast" | is.na(Order)) # The following are groups we want to filter out
 ps_new = subset_taxa(ps_new, Family != "Mitochondria" | is.na(Family))
-ps_new <- subset_taxa(ps_new, Phylum != "Incertae_Sedis")
+ps_new <- subset_taxa(ps_new, Phylum != "Unassigned")
 
 # Remove the controls for now - extraction blank and NTC sample
 ps_sub <- subset_samples(ps_new, Treatment != "Blank") # Remove controls
@@ -66,18 +67,18 @@ barplot <- ps_rare %>%
   group_by(Treatment, Time, Order) %>% # Group by treatment and time
   summarise(Abundance = mean(Abundance)) # Summarize at the mean
 
-focus <- c("Leptospirales", "Micrococcales", "Puniceispirillales", "Burkholderiales", "Pseudomonadales", "Enterobacterales", "Cytophagales", "Pelagibacterales", "Rhodobacterales", "Flavobacteriales") # Focus on top 10 groups
+focus <- c("Cellulomonadales", "Burkholderiales", "Methylophilales", "Candidatus_Puniceispirillales", "Pseudomonadales", "Alteromonadales", "Cytophagales", "Candidatus_Pelagibacterales", "Rhodobacterales", "Flavobacteriales") # Focus on top 10 groups
 barplot$Order <- ifelse(barplot$Order %in% focus, barplot$Order, "Others") # Others category for plotting
 barplot_16S = barplot # Rename for clarity
 barplot_16S$Order <- as.character(barplot_16S$Order) # Convert to character
 barplot_16S$Time <- as.factor(barplot_16S$Time) # Convert to factor
 
 p <- ggplot(data = barplot_16S, aes(x = Time, y = Abundance, fill = Order))
-p$data$Order <- factor(p$data$Order, levels = c("Others","Leptospirales", "Micrococcales", "Puniceispirillales", "Burkholderiales", "Pseudomonadales", "Enterobacterales", "Cytophagales", "Pelagibacterales", "Rhodobacterales", "Flavobacteriales")) # Set order of groups in the plot
+p$data$Order <- factor(p$data$Order, levels = c("Others", "Cellulomonadales", "Burkholderiales", "Methylophilales", "Candidatus_Puniceispirillales", "Pseudomonadales", "Alteromonadales", "Cytophagales", "Candidatus_Pelagibacterales", "Rhodobacterales", "Flavobacteriales")) # Set order of groups in the plot
 p$data$Treatment <- factor(p$data$Treatment, levels = c("Natural", "Media", "Host", "Infected")) # Set order of treatments
 p + geom_bar(aes(), stat = "identity", position = "fill", width = 0.9) +
   scale_y_continuous(expand = c(0, 0)) + geom_hline(yintercept = 0) + theme_bw() + 
-  scale_fill_manual(values = rev(c("#0072B2", "#D55E00", "#009E73", "#E69F00", "#56B4E9", "#CC79A7", "#F0E442", "#F7CDA4", "#A5CFCC", "#332288", "#757575"))) +
+  scale_fill_manual(values = rev(c("#0072B2", "#D55E00", "#009E73", "#E69F00", "#56B4E9", "#CC79A7", "#A5CFCC", "#F7CDA4", "#F0E442", "#332288", "#757575"))) +
   theme(axis.text.x=element_text(angle= 45,vjust = 1, hjust = 1)) + 
   theme(legend.position = "right") +  theme(text = element_text(size = 12)) + guides(fill=guide_legend(nrow = 14, ncol = 1)) + 
   facet_grid(~Treatment, scales = "free_x", space = "free_x") + labs(y = "Relative abundance (%)")
