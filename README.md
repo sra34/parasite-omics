@@ -26,7 +26,7 @@ Protist parasites are widespread in marine microbial communities, but their effe
 * Primer removal with Cutadapt
 * Sequence processing in [QIIME 2](https://qiime2.org/)
 * Amplicon sequence variants (ASVs) inferred with paired-end DADA2
-* Taxonomic assignment with a Naïve Bayes classifier trained against SILVA v138.2
+* Taxonomic assignment with a Naïve Bayes classifier trained against SILVA v144
 * Removal of chloroplast, mitochondrial, phylum-unassigned, and singleton ASVs
 * Community analyses in R using packages including `phyloseq`, `vegan`, and `tidyverse`
 
