@@ -5,7 +5,7 @@ This repository contains QIIME 2 compatible files, metadata, R code, and all oth
 **Protist parasite infection alters phytoplankton-derived metabolites and restructures coastal bacterial communities**<br/>
 *Sean R. Anderson, Philip F. Place, Natalie R. Cohen, Kelsey L. Poulson-Ellestad, and Elizabeth L. Harvey,  (2026)*<br/>
 
-Preprint: *link will be added when available*
+[Preprint available](https://www.biorxiv.org/content/10.64898/2026.12.01.770195v1)
 
 Final manuscript: *link will be added upon publication*
 
